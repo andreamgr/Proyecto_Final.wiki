@@ -43,6 +43,22 @@ La función "leerADC" retorna un valor entero con la conversión hecha del canal
 
 ![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/int_ADC.png)
 
+Posteriormente tenemos un array de flotantes que nos permite almacenar las notas de la partitura de la canción que suena de fondo:
+![image](https://user-images.githubusercontent.com/88679162/142918065-73a1a805-cf25-471e-8ca3-45205ce6398d.png)
+
+Y la función canción se encarga de tocar la canción, con ayuda de un contador temporal el cual nos ayuda a tomar en cuenta el puntaje del jugador y al mismo tiempo tocar las notas e ir recorriendo el array de flotantes. 
+
+![image](https://user-images.githubusercontent.com/88679162/142918921-b5d3b1dc-987a-4cdc-9b5c-d88d56579947.png)
+
+Ahora, como nuestro código se encarga de ejecutar de fondo las acciones a la par de la canción estas se ejecutan en esta función, también y no por ello menos importante, hay dos eventos simultáneos, que corresponde a la acción de nuestro personaje cuando llegan a la posición final e inical esto permite el loop jugable y dar la ilusión de progreso.
+
+Primer evento que es el de la posición inicial del personaje
+
+![image](https://user-images.githubusercontent.com/88679162/142919065-164379bc-5442-4e3c-9c13-2140d1ea2d04.png)
+
+Segundo evento que es el de la posición "final" del personaje
+
+![image](https://user-images.githubusercontent.com/88679162/142919199-26d07618-3590-4662-869c-de56ae3c1e3f.png)
 
 ## Adjuntos a reportar
 1. Entregar un reporte en github con los detalles de cada una de las partes involucradas en el proyecto
