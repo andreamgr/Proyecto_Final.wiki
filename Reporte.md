@@ -26,22 +26,22 @@ Al momento de comenzar el juego se reproduce una melodía. De igual manera que l
 
 Se inició configurando el timer 0, encargado de tocar la nota deseada durante un tiempo determinado 
 
-![image](https://github.com/andreamgr/Proyecto_Final/img/timer0.png)
+![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/timer0.png)
 
 Como se puede observar, timer 0 se configuró como temporizador de 8 bits (contando cada ciclo del reloj del microcontrolador tcy).
 A continuación se observa la función tocar nota que recibe como parámetros la frecuencia de la nota y el tiempo deseado a tocar, además que permite la actualización de la variable k, que permite al personaje "saltar". 
 
-![image](https://github.com/andreamgr/Proyecto_Final/img/notas.png)
+![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/notas.png)
 
 
 Configuración del ADC.
 En esta configuración se habilitó el canal AN0, para la entrada del potenciómetro, el registro ADCON1 permite elegir que puertos se utilizarán del ADC. ADCON2, permite elegir los TAD, los cuales definen la velocidad de conversión, así como la selección de un preescalador para el reloj.
 
-![image](https://github.com/andreamgr/Proyecto_Final/img/ADC.png)
+![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/ADC.png)
 
 La función "leerADC" retorna un valor entero con la conversión hecha del canal seleccionado en su parámetro, este está dividido entre 64, puesto que al ser una conversión de 10 bits (1023), solamente son necesarios números del 0 al 16 para la ubicación del personaje en pantalla.
 
-![image](https://github.com/andreamgr/Proyecto_Final/img/int_adc.png)
+![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/int_adc.png)
 
 
 ## Adjuntos a reportar
