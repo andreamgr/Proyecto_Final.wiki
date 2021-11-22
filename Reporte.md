@@ -41,7 +41,7 @@ En esta configuración se habilitó el canal AN0, para la entrada del potencióm
 
 La función "leerADC" retorna un valor entero con la conversión hecha del canal seleccionado en su parámetro, este está dividido entre 64, puesto que al ser una conversión de 10 bits (1023), solamente son necesarios números del 0 al 16 para la ubicación del personaje en pantalla.
 
-![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/int_adc.png)
+![image](https://github.com/andreamgr/Proyecto_Final/blob/main/img/int_ADC.png)
 
 
 ## Adjuntos a reportar
