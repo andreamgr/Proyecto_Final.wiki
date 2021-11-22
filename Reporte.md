@@ -60,6 +60,8 @@ Segundo evento que es el de la posición "final" del personaje
 
 ![image](https://user-images.githubusercontent.com/88679162/142919199-26d07618-3590-4662-869c-de56ae3c1e3f.png)
 
-## Adjuntos a reportar
-1. Entregar un reporte en github con los detalles de cada una de las partes involucradas en el proyecto
+## Video Final
+En el siguiente video se muestra la demostración de forma física:
+**https://youtube.com/shorts/Qeo_CwAC2z8?feature=share**
+
 
