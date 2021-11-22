@@ -1,5 +1,5 @@
 # Proyecto Final
-## Juego usando LCD 16x4
+## Juego usando LCD 16x2
  
 ## Descripción
 Se diseñará un juego en el que a través de un potenciómetro se controla la posición de un objeto. El usuario lo puede mover entre las dos l´ıneas y el objetivo será interactuar con el escenario propuesto. A continuación se presentan algunos ejemplos:
