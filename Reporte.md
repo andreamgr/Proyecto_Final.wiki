@@ -60,6 +60,11 @@ Segundo evento que es el de la posición "final" del personaje
 
 ![image](https://user-images.githubusercontent.com/88679162/142919199-26d07618-3590-4662-869c-de56ae3c1e3f.png)
 
+También simulamos el juego en Proteus para asegurarnos que funcionara correctamente. 
+![image]()
+
+Por último, al ver que juego funcionaba correctamente en Proteus hicimos las conexiones necesarias para ´presentarlo de manera física lo cual nos llevo a modificar el código ya que no estábamos observando a los personajes en la pantalla LCD, se tuvieron que agregar varias líneas de "delays"  y "limpiar pantalla" para evitar que el buffer se llene, y no se muestren los personajes.  
+
 ## Video Final
 En el siguiente video se muestra la demostración de forma física:
 **https://youtube.com/shorts/Qeo_CwAC2z8?feature=share**
